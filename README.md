@@ -102,5 +102,4 @@ end
 |---|---|---|---|
 | Mermaid | 30–35 | O‘rganib chiqishda biroz qiyinchilik bo‘ldi | Bilmagan joylarimni sun’iy intellektdan o‘rganib chiqdim |
 | PlantUML | 25 | Kodlarni yozishda qiyinchiliklar bo‘ldi | Sun’iy intellekt yordamida xatolarimni o‘rganib chiqdim |
-| draw.io | | | |
-| StarUML | | | |
+
