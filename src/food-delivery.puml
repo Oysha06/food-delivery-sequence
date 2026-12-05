@@ -1,0 +1,28 @@
+@startuml
+autonumber
+title Food delivery: buyurtma - to'lov - kuryer tayinlash
+actor "Mijoz" as M
+participant "Ilova" as I
+participant "Buyurtma xizmati" as B
+participant "To'lov tizimi" as T
+participant "Kuryer xizmati" as K
+actor "Kuryer" as C
+M -> I : Taom tanlab, buyurtma beradi
+I -> B : Buyurtma yaratish
+B -> T : To'lov so'rovi
+alt To'lov muvaffaqiyatli
+T --> B : To'lov tasdiqlandi
+B -> K : Kuryer so'rash
+loop Kuryer qabul qilguncha
+K -> C : Buyurtma taklifi
+C --> K : Javob: qabul / rad
+end
+K --> B : Kuryer tayinlandi
+B --> I : Buyurtma tasdiqlandi
+I --> M : Kuryer ma'lumoti va yetkazish vaqti
+else To'lov rad etildi
+T --> B : To'lov xatosi
+B --> I : Buyurtma bekor qilindi
+I --> M : Xatolik haqida xabar
+end
+@enduml

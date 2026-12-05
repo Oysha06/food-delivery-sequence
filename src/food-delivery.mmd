@@ -1,0 +1,26 @@
+sequenceDiagram
+    autonumber
+    actor M as Mijoz
+    participant I as Ilova
+    participant B as Buyurtma xizmati
+    participant T as To'lov tizimi
+    participant K as Kuryer xizmati
+    actor C as Kuryer
+    M->>I: Taom tanlab, buyurtma beradi
+    I->>B: Buyurtma yaratish
+    B->>T: To'lov so'rovi
+    alt To'lov muvaffaqiyatli
+    T-->>B: To'lov tasdiqlandi
+    B->>K: Kuryer so'rash
+    loop Kuryer qabul qilguncha
+    K->>C: Buyurtma taklifi
+    C-->>K: Javob: qabul / rad
+    end
+    K-->>B: Kuryer tayinlandi
+    B-->>I: Buyurtma tasdiqlandi
+    I-->>M: Kuryer ma'lumoti va yetkazish vaqti
+    else To'lov rad etildi
+    T-->>B: To'lov xatosi
+    B-->>I: Buyurtma bekor qilindi
+    I-->>M: Xatolik haqida xabar
+    end

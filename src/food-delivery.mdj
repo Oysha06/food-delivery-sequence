@@ -1,0 +1,272 @@
+{
+  "_type": "Project",
+  "_id": "PRJ",
+  "name": "Food delivery",
+  "ownedElements": [
+    {
+      "_type": "UMLCollaboration",
+      "_id": "COL",
+      "_parent": {
+        "$ref": "PRJ"
+      },
+      "name": "Food delivery",
+      "ownedElements": [
+        {
+          "_type": "UMLInteraction",
+          "_id": "INT",
+          "_parent": {
+            "$ref": "COL"
+          },
+          "name": "Buyurtma jarayoni",
+          "participants": [
+            {
+              "_type": "UMLLifeline",
+              "_id": "LM",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Mijoz"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "LI",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Ilova"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "LB",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Buyurtma xizmati"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "LT",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "To'lov tizimi"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "LK",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Kuryer xizmati"
+            },
+            {
+              "_type": "UMLLifeline",
+              "_id": "LC",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Kuryer"
+            }
+          ],
+          "messages": [
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG1",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Taom tanlab, buyurtma beradi",
+              "source": {
+                "$ref": "LM"
+              },
+              "target": {
+                "$ref": "LI"
+              },
+              "messageSort": "synchCall"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG2",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Buyurtma yaratish",
+              "source": {
+                "$ref": "LI"
+              },
+              "target": {
+                "$ref": "LB"
+              },
+              "messageSort": "synchCall"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG3",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "To'lov so'rovi",
+              "source": {
+                "$ref": "LB"
+              },
+              "target": {
+                "$ref": "LT"
+              },
+              "messageSort": "synchCall"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG4",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "To'lov tasdiqlandi",
+              "source": {
+                "$ref": "LT"
+              },
+              "target": {
+                "$ref": "LB"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG5",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Kuryer so'rash",
+              "source": {
+                "$ref": "LB"
+              },
+              "target": {
+                "$ref": "LK"
+              },
+              "messageSort": "synchCall"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG6",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Buyurtma taklifi",
+              "source": {
+                "$ref": "LK"
+              },
+              "target": {
+                "$ref": "LC"
+              },
+              "messageSort": "synchCall"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG7",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Javob: qabul / rad",
+              "source": {
+                "$ref": "LC"
+              },
+              "target": {
+                "$ref": "LK"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG8",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Kuryer tayinlandi",
+              "source": {
+                "$ref": "LK"
+              },
+              "target": {
+                "$ref": "LB"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG9",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Buyurtma tasdiqlandi",
+              "source": {
+                "$ref": "LB"
+              },
+              "target": {
+                "$ref": "LI"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG10",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Kuryer ma'lumoti va yetkazish vaqti",
+              "source": {
+                "$ref": "LI"
+              },
+              "target": {
+                "$ref": "LM"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG11",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "To'lov xatosi",
+              "source": {
+                "$ref": "LT"
+              },
+              "target": {
+                "$ref": "LB"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG12",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Buyurtma bekor qilindi",
+              "source": {
+                "$ref": "LB"
+              },
+              "target": {
+                "$ref": "LI"
+              },
+              "messageSort": "replyMessage"
+            },
+            {
+              "_type": "UMLMessage",
+              "_id": "MSG13",
+              "_parent": {
+                "$ref": "INT"
+              },
+              "name": "Xatolik haqida xabar",
+              "source": {
+                "$ref": "LI"
+              },
+              "target": {
+                "$ref": "LM"
+              },
+              "messageSort": "replyMessage"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
